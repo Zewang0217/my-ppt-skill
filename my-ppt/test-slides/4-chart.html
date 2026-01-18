@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Metrics</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: #0F172A;
+            background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            font-family: Arial, sans-serif;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+        }
+        .tech-grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+            background-size: 20pt 20pt;
+            opacity: 0.3;
+        }
+        .header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 80pt;
+            background-color: rgba(15, 23, 42, 0.9);
+            border-bottom: 3pt solid #3B82F6;
+            display: flex;
+            align-items: center;
+            padding: 0 20pt;
+            z-index: 1;
+        }
+        h1 {
+            font-size: 28pt;
+            font-family: 'Arial Black', Arial, sans-serif;
+            color: #3B82F6;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .content {
+            position: absolute;
+            top: 90pt;
+            left: 20pt;
+            right: 20pt;
+            bottom: 20pt;
+            display: flex;
+            flex-direction: column;
+            gap: 20pt;
+        }
+        .chart-container {
+            flex: 3;
+            background-color: rgba(30, 41, 59, 0.5);
+            border-radius: 5pt;
+            padding: 20pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+        }
+        .placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(16, 185, 129, 0.1);
+            border: 2pt dashed #10B981;
+            border-radius: 5pt;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18pt;
+            color: #10B981;
+            text-align: center;
+        }
+        .data-summary {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20pt;
+        }
+        .metric-card {
+            background-color: rgba(30, 41, 59, 0.5);
+            border-radius: 5pt;
+            padding: 20pt;
+            text-align: center;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+        }
+        .metric-value {
+            font-size: 32pt;
+            font-weight: bold;
+            color: #F59E0B;
+            margin-bottom: 5pt;
+            font-family: 'Courier New', monospace;
+        }
+        .metric-label {
+            font-size: 14pt;
+            color: #8B5CF6;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .chart-title {
+            font-size: 20pt;
+            color: #10B981;
+            margin-bottom: 15pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3pt;
+            background: linear-gradient(90deg, #3B82F6, #8B5CF6, #10B981);
+        }
+    </style>
+</head>
+<body>
+    <div class="tech-grid"></div>
+    
+    <div class="header">
+        <h1>Key Metrics</h1>
+    </div>
+    
+    <div class="content">
+        <div class="chart-container">
+            <div class="chart-title">图表标题</div>
+            <div class="placeholder">图表将显示在这里</div>
+        </div>
+        
+        <div class="data-summary">
+            <div class="metric-card">
+                <div class="metric-value">1,234</div>
+                <div class="metric-label">指标 1</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">56.7%</div>
+                <div class="metric-label">指标 2</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">$89.0K</div>
+                <div class="metric-label">指标 3</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer"></div>
+</body>
+</html>

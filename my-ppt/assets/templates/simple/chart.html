@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20pt;
+            height: calc(100% - 120pt);
+        }
+        .chart-container {
+            flex: 3;
+            background-color: rgba(59, 130, 246, 0.05);
+            border-radius: 5pt;
+            padding: 20pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(16, 185, 129, 0.05);
+            border: 2pt dashed {{accentColor}};
+            border-radius: 5pt;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18pt;
+            color: {{accentColor}};
+            text-align: center;
+        }
+        .data-summary {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20pt;
+        }
+        .metric-card {
+            background-color: rgba(59, 130, 246, 0.05);
+            border-radius: 5pt;
+            padding: 20pt;
+            text-align: center;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .metric-value {
+            font-size: 32pt;
+            font-weight: bold;
+            color: {{highlightColor}};
+            margin-bottom: 5pt;
+        }
+        .metric-label {
+            font-size: 14pt;
+            color: {{secondaryColor}};
+        }
+        .chart-title {
+            font-size: 20pt;
+            color: {{secondaryColor}};
+            margin-bottom: 15pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="content">
+        <div class="chart-container">
+            <div class="chart-title">图表标题</div>
+            <div class="placeholder">图表将显示在这里</div>
+        </div>
+        
+        <div class="data-summary">
+            <div class="metric-card">
+                <div class="metric-value">1,234</div>
+                <div class="metric-label">指标 1</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">56.7%</div>
+                <div class="metric-label">指标 2</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">$89.0K</div>
+                <div class="metric-label">指标 3</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40pt;
+        }
+        h1 {
+            font-size: 36pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+        }
+        .content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 20pt;
+        }
+        .summary-card {
+            background-color: rgba(59, 130, 246, 0.05);
+            border-radius: 5pt;
+            padding: 20pt;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .card-icon {
+            font-size: 48pt;
+            color: {{accentColor}};
+            margin-bottom: 15pt;
+        }
+        h2 {
+            font-size: 20pt;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        p {
+            font-size: 16pt;
+            line-height: 1.4;
+        }
+        .highlight {
+            color: {{highlightColor}};
+            font-weight: bold;
+        }
+        .conclusion {
+            grid-column: 1 / -1;
+            background-color: rgba(16, 185, 129, 0.05);
+            border: 2pt solid {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Summary</h1>
+    </div>
+    
+    <div class="content">
+        <div class="summary-card">
+            <div class="card-icon">📋</div>
+            <h2>Key Findings</h2>
+            <p>主要发现和洞察，使用简明的语言概括核心内容。</p>
+        </div>
+        
+        <div class="summary-card">
+            <div class="card-icon">📈</div>
+            <h2>Results</h2>
+            <p>项目或研究的主要成果，突出 <span class="highlight">重要数据</span> 和指标。</p>
+        </div>
+        
+        <div class="summary-card">
+            <div class="card-icon">💡</div>
+            <h2>Insights</h2>
+            <p>从数据和结果中获得的洞察和理解，支持后续决策。</p>
+        </div>
+        
+        <div class="summary-card">
+            <div class="card-icon">🔧</div>
+            <h2>Solutions</h2>
+            <p>基于洞察提出的解决方案和改进建议。</p>
+        </div>
+        
+        <div class="summary-card conclusion">
+            <div class="card-icon">🚀</div>
+            <h2>Conclusion</h2>
+            <p>总结性陈述，强调项目的价值和影响，并提出明确的 <span class="highlight">下一步计划</span>。</p>
+        </div>
+    </div>
+</body>
+</html>

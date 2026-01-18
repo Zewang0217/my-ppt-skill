@@ -1,0 +1,116 @@
+{
+  "report": {
+    "name": "Report Type",
+    "description": "Data visualization, bullet lists, summary pages, and charts",
+    "slides": [
+      {
+        "template": "title",
+        "title": "Report Title"
+      },
+      {
+        "template": "agenda",
+        "title": "Agenda"
+      },
+      {
+        "template": "content",
+        "title": "Introduction"
+      },
+      {
+        "template": "chart",
+        "title": "Key Metrics"
+      },
+      {
+        "template": "content",
+        "title": "Analysis"
+      },
+      {
+        "template": "chart",
+        "title": "Comparison"
+      },
+      {
+        "template": "content",
+        "title": "Recommendations"
+      },
+      {
+        "template": "summary",
+        "title": "Summary"
+      }
+    ]
+  },
+  "record": {
+    "name": "Record Type",
+    "description": "Timeline, note format, and documented structure",
+    "slides": [
+      {
+        "template": "title",
+        "title": "Meeting Record"
+      },
+      {
+        "template": "content",
+        "title": "Meeting Information"
+      },
+      {
+        "template": "content",
+        "title": "Attendees"
+      },
+      {
+        "template": "content",
+        "title": "Agenda Items"
+      },
+      {
+        "template": "content",
+        "title": "Discussion Points"
+      },
+      {
+        "template": "content",
+        "title": "Decisions Made"
+      },
+      {
+        "template": "content",
+        "title": "Action Items"
+      },
+      {
+        "template": "content",
+        "title": "Next Steps"
+      }
+    ]
+  },
+  "presentation": {
+    "name": "Presentation Type",
+    "description": "Large images, visual impact, and storytelling",
+    "slides": [
+      {
+        "template": "title",
+        "title": "Presentation Title"
+      },
+      {
+        "template": "agenda",
+        "title": "Agenda"
+      },
+      {
+        "template": "content",
+        "title": "The Problem"
+      },
+      {
+        "template": "content",
+        "title": "Our Solution"
+      },
+      {
+        "template": "content",
+        "title": "Key Features"
+      },
+      {
+        "template": "content",
+        "title": "Benefits"
+      },
+      {
+        "template": "content",
+        "title": "Use Cases"
+      },
+      {
+        "template": "summary",
+        "title": "Conclusion"
+      }
+    ]
+  }
+}

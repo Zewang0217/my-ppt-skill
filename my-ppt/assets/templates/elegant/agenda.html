@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+            font-family: Georgia, serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40pt;
+        }
+        h1 {
+            font-size: 36pt;
+            font-family: Georgia, serif;
+            color: {{primaryColor}};
+            font-style: italic;
+        }
+        .content {
+            max-width: 70%;
+            margin: 0 auto;
+        }
+        .agenda-list {
+            list-style-type: none;
+        }
+        .agenda-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25pt;
+            padding: 15pt 0;
+            border-bottom: 1pt solid rgba(139, 92, 246, 0.1);
+        }
+        .item-number {
+            font-size: 24pt;
+            font-weight: bold;
+            color: {{accentColor}};
+            margin-right: 20pt;
+            min-width: 30pt;
+            font-style: italic;
+        }
+        .item-content {
+            flex: 1;
+        }
+        .item-title {
+            font-size: 20pt;
+            color: {{primaryColor}};
+            font-family: Georgia, serif;
+        }
+        .item-description {
+            font-size: 14pt;
+            color: {{secondaryColor}};
+        }
+        .decorative-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300pt;
+            height: 300pt;
+            border: 1pt solid rgba(139, 92, 246, 0.1);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-circle"></div>
+    
+    <div class="header">
+        <h1>Agenda</h1>
+    </div>
+    
+    <div class="content">
+        <ul class="agenda-list">
+            <li class="agenda-item">
+                <div class="item-number">1</div>
+                <div class="item-content">
+                    <div class="item-title">介绍</div>
+                    <div class="item-description">项目背景与目标</div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number">2</div>
+                <div class="item-content">
+                    <div class="item-title">主要功能</div>
+                    <div class="item-description">核心功能与特性</div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number">3</div>
+                <div class="item-content">
+                    <div class="item-title">技术实现</div>
+                    <div class="item-description">架构与技术栈</div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number">4</div>
+                <div class="item-content">
+                    <div class="item-title">成果展示</div>
+                    <div class="item-description">数据与效果</div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number">5</div>
+                <div class="item-content">
+                    <div class="item-title">总结与展望</div>
+                    <div class="item-description">结论与未来计划</div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

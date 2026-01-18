@@ -1,0 +1,94 @@
+{
+  "tech": {
+    "name": "Tech Style",
+    "description": "Modern, futuristic design with deep backgrounds and neon accents",
+    "colors": {
+      "primary": "#3B82F6",
+      "secondary": "#8B5CF6",
+      "accent": "#10B981",
+      "text": "#FFFFFF",
+      "highlight": "#F59E0B",
+      "background": "#0F172A"
+    },
+    "fonts": {
+      "heading": "'Arial Black', Arial, sans-serif",
+      "body": "'Arial', sans-serif",
+      "code": "'Courier New', monospace"
+    },
+    "background": {
+      "type": "gradient",
+      "color": "#0F172A",
+      "gradient": {
+        "direction": "135deg",
+        "colors": ["#0F172A", "#1E293B", "#334155"]
+      }
+    },
+    "layout": {
+      "margin": "20pt",
+      "sectionWidth": "720pt",
+      "sectionHeight": "405pt",
+      "headerHeight": "80pt",
+      "footerHeight": "40pt"
+    }
+  },
+  "simple": {
+    "name": "Simple Style",
+    "description": "Minimalist, clean design with white backgrounds and clear typography",
+    "colors": {
+      "primary": "#3B82F6",
+      "secondary": "#64748B",
+      "accent": "#10B981",
+      "text": "#1E293B",
+      "highlight": "#F59E0B",
+      "background": "#FFFFFF"
+    },
+    "fonts": {
+      "heading": "'Arial Bold', Arial, sans-serif",
+      "body": "'Arial', sans-serif",
+      "code": "'Courier New', monospace"
+    },
+    "background": {
+      "type": "solid",
+      "color": "#FFFFFF"
+    },
+    "layout": {
+      "margin": "30pt",
+      "sectionWidth": "720pt",
+      "sectionHeight": "405pt",
+      "headerHeight": "60pt",
+      "footerHeight": "30pt"
+    }
+  },
+  "elegant": {
+    "name": "Elegant Style",
+    "description": "Sophisticated design with soft tones and refined details",
+    "colors": {
+      "primary": "#8B5CF6",
+      "secondary": "#EC4899",
+      "accent": "#F59E0B",
+      "text": "#1E293B",
+      "highlight": "#3B82F6",
+      "background": "#F8FAFC"
+    },
+    "fonts": {
+      "heading": "'Georgia Bold', Georgia, serif",
+      "body": "'Georgia', serif",
+      "code": "'Courier New', monospace"
+    },
+    "background": {
+      "type": "gradient",
+      "color": "#F8FAFC",
+      "gradient": {
+        "direction": "180deg",
+        "colors": ["#F8FAFC", "#E2E8F0"]
+      }
+    },
+    "layout": {
+      "margin": "25pt",
+      "sectionWidth": "720pt",
+      "sectionHeight": "405pt",
+      "headerHeight": "70pt",
+      "footerHeight": "35pt"
+    }
+  }
+}

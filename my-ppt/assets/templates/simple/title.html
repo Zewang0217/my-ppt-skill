@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30pt;
+        }
+        .header {
+            text-align: center;
+            max-width: 90%;
+        }
+        h1 {
+            font-size: 48pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            color: {{primaryColor}};
+            margin-bottom: 20pt;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 40pt;
+            font-weight: normal;
+        }
+        .footer {
+            position: absolute;
+            bottom: 30pt;
+            left: 30pt;
+            right: 30pt;
+            text-align: center;
+            font-size: 14pt;
+            color: {{secondaryColor}};
+        }
+        .accent-line {
+            width: 150pt;
+            height: 4pt;
+            background-color: {{accentColor}};
+            margin: 30pt 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+        <div class="accent-line"></div>
+        <h2>副标题或简短描述</h2>
+    </div>
+    
+    <div class="footer">
+        <p>作者：Your Name | 日期：2024-01-01</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .content {
+            display: flex;
+            gap: 30pt;
+        }
+        .left-panel {
+            flex: 1;
+        }
+        .right-panel {
+            flex: 1;
+        }
+        h2 {
+            font-size: 20pt;
+            color: {{secondaryColor}};
+            margin-bottom: 15pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        ul {
+            list-style-type: none;
+            margin-left: 10pt;
+        }
+        li {
+            font-size: 16pt;
+            margin-bottom: 12pt;
+            position: relative;
+            padding-left: 25pt;
+            line-height: 1.4;
+        }
+        li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: {{accentColor}};
+            font-size: 20pt;
+            line-height: 0.9;
+        }
+        p {
+            font-size: 16pt;
+            line-height: 1.6;
+            margin-bottom: 15pt;
+        }
+        .highlight {
+            color: {{highlightColor}};
+            font-weight: bold;
+        }
+        .card {
+            background-color: rgba(59, 130, 246, 0.05);
+            border-radius: 5pt;
+            padding: 20pt;
+            border-left: 5pt solid {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="content">
+        <div class="left-panel">
+            <div class="card">
+                <h2>左侧标题</h2>
+                <ul>
+                    <li>主要观点 1</li>
+                    <li>主要观点 2</li>
+                    <li>主要观点 3</li>
+                    <li>主要观点 4</li>
+                    <li>主要观点 5</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="right-panel">
+            <div class="card">
+                <h2>右侧标题</h2>
+                <p>这里是详细内容描述，可以包含段落文本，用于解释或补充左侧的要点。</p>
+                <p>使用 <span class="highlight">高亮文本</span> 来强调重要信息或关键数据。</p>
+                <p>保持内容简洁明了，每段不超过 3-4 句话。</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

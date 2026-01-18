@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: #0F172A;
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            overflow: hidden;
+        }
+        .tech-grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-top: 1px solid rgba(59, 130, 246, 0.1);
+            border-left: 1px solid rgba(59, 130, 246, 0.1);
+            opacity: 0.3;
+        }
+        .header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 80pt;
+            background-color: rgba(15, 23, 42, 0.9);
+            border-bottom: 3pt solid {{primaryColor}};
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20pt;
+            z-index: 1;
+        }
+        h1 {
+            font-size: 32pt;
+            font-family: 'Arial Black', Arial, sans-serif;
+            color: {{primaryColor}};
+            text-transform: uppercase;
+            letter-spacing: 2pt;
+        }
+        .content {
+            position: absolute;
+            top: 100pt;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            z-index: 1;
+        }
+        .agenda-list {
+            list-style-type: none;
+        }
+        .agenda-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20pt;
+            background-color: rgba(30, 41, 59, 0.5);
+            padding: 15pt;
+            border-radius: 5pt;
+            border-left: 5pt solid {{accentColor}};
+            transition: all 0.3s ease;
+        }
+        .agenda-item:hover {
+            transform: translateX(10pt);
+            background-color: rgba(30, 41, 59, 0.7);
+        }
+        .item-number {
+            font-size: 36pt;
+            font-weight: bold;
+            color: {{highlightColor}};
+            font-family: 'Courier New', monospace;
+            margin-right: 20pt;
+            min-width: 40pt;
+        }
+        .item-content {
+            flex: 1;
+        }
+        .item-title {
+            font-size: 20pt;
+            color: {{accentColor}};
+            margin-bottom: 5pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .item-description {
+            font-size: 14pt;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .divider {
+            width: 100%;
+            height: 2pt;
+            background-color: {{secondaryColor}};
+            margin: 30pt 0;
+            opacity: 0.5;
+        }
+        .footer {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3pt;
+            background-color: {{primaryColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Agenda</h1>
+    </div>
+    
+    <div class="content">
+        <div class="divider"></div>
+        
+        <ul class="agenda-list">
+            <li class="agenda-item">
+                <div class="item-number"><p>1</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>介绍</p></div>
+                    <div class="item-description"><p>项目背景与目标</p></div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number"><p>2</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>主要功能</p></div>
+                    <div class="item-description"><p>核心功能与特性</p></div>
+                </div>
+            </li>
+        </ul>
+        
+        <div class="divider"></div>
+    </div>
+</body>
+</html>

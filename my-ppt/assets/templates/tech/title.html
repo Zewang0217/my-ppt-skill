@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: #0F172A;
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .header {
+            text-align: center;
+            z-index: 1;
+            max-width: 90%;
+        }
+        h1 {
+            font-size: 48pt;
+            font-family: 'Arial Black', Arial, sans-serif;
+            color: {{primaryColor}};
+            margin-bottom: 20pt;
+            text-transform: uppercase;
+            letter-spacing: 2pt;
+            text-shadow: 0 0 10pt rgba(59, 130, 246, 0.5);
+        }
+        h2 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 40pt;
+            font-weight: normal;
+        }
+        .accent-line {
+            width: 200pt;
+            height: 3pt;
+            background-color: {{accentColor}};
+            margin: 30pt 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+        <div class="accent-line"></div>
+        <h2>副标题或简短描述</h2>
+    </div>
+</body>
+</html>
