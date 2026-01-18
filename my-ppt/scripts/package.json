@@ -1,0 +1,17 @@
+{
+  "name": "my-ppt-scripts",
+  "version": "1.0.0",
+  "description": "Scripts for My PPT Skill",
+  "main": "convert_with_official.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ppt", "presentation", "html2pptx"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "playwright": "^1.57.0",
+    "sharp": "^0.34.5"
+  }
+}
