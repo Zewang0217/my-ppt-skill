@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .summary-container {
+            flex: 1;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 5pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .summary-list {
+            list-style-type: square;
+            padding-left: 30pt;
+        }
+        .summary-list li {
+            font-size: 20pt;
+            line-height: 1.8;
+            color: {{secondaryColor}};
+            margin-bottom: 20pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="summary-container">
+        <ul class="summary-list">
+            <li>总结要点 1：这里是第一点总结内容，简洁明了地概括主要信息</li>
+            <li>总结要点 2：这里是第二点总结内容，突出关键结论和发现</li>
+            <li>总结要点 3：这里是第三点总结内容，强调重要的建议和下一步行动</li>
+            <li>总结要点 4：这里是第四点总结内容，总结整体成果和价值</li>
+            <li>总结要点 5：这里是第五点总结内容，展望未来发展方向</li>
+        </ul>
+    </div>
+</body>
+</html>

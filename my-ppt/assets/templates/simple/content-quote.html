@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 40pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .quote-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 5pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+            position: relative;
+        }
+        .quote {
+            font-size: 26pt;
+            line-height: 1.6;
+            color: {{secondaryColor}};
+            text-align: center;
+            position: relative;
+            font-family: 'Arial Italic', Arial, sans-serif;
+        }
+        .quote::before {
+            content: '"';
+            font-size: 70pt;
+            color: {{primaryColor}};
+            position: absolute;
+            top: -35pt;
+            left: -25pt;
+            opacity: 0.2;
+        }
+        .quote::after {
+            content: '"';
+            font-size: 70pt;
+            color: {{primaryColor}};
+            position: absolute;
+            bottom: -50pt;
+            right: -25pt;
+            opacity: 0.2;
+        }
+        .quote-author {
+            font-size: 20pt;
+            color: {{primaryColor}};
+            margin-top: 30pt;
+            text-align: right;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="quote-container">
+        <div class="quote-content">
+            <div class="quote">这里是引用的内容，用于强调重要的观点或名人名言。引用内容应该简洁有力，能够引起观众的共鸣。</div>
+            <div class="quote-author">— 引用作者</div>
+        </div>
+    </div>
+</body>
+</html>

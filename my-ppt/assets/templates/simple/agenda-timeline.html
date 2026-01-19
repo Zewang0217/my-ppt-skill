@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .timeline-container {
+            flex: 1;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 5pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+            position: relative;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 40pt;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10pt;
+            top: 0;
+            bottom: 0;
+            width: 2pt;
+            background-color: {{primaryColor}};
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35pt;
+        }
+        .timeline-dot {
+            position: absolute;
+            left: -35pt;
+            top: 5pt;
+            width: 20pt;
+            height: 20pt;
+            background-color: {{primaryColor}};
+            border-radius: 50%;
+            border: 4pt solid rgba(255, 255, 255, 0.9);
+        }
+        .timeline-content {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 20pt;
+            border-radius: 5pt;
+            border-left: 4pt solid {{primaryColor}};
+        }
+        .timeline-content h3 {
+            font-size: 22pt;
+            color: {{primaryColor}};
+            margin-bottom: 8pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .timeline-content p {
+            font-size: 18pt;
+            line-height: 1.5;
+            color: {{textColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="timeline-container">
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>议程项 1</h3>
+                    <p>这里是议程的第一个项目，包含简短描述</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>议程项 2</h3>
+                    <p>这里是议程的第二个项目，包含简短描述</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>议程项 3</h3>
+                    <p>这里是议程的第三个项目，包含简短描述</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>议程项 4</h3>
+                    <p>这里是议程的第四个项目，包含简短描述</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

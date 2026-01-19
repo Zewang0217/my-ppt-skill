@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .key-points-container {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25pt;
+        }
+        .key-point {
+            background-color: rgba(15, 23, 42, 0.8);
+            border-radius: 8pt;
+            padding: 30pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 15pt rgba(59, 130, 246, 0.1);
+        }
+        .key-point h3 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 15pt;
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            text-align: center;
+            border-bottom: 2pt solid {{primaryColor}};
+            padding-bottom: 10pt;
+            letter-spacing: 0.5pt;
+        }
+        .key-point p {
+            font-size: 18pt;
+            line-height: 1.6;
+            color: {{textColor}};
+            text-align: center;
+        }
+        .tech-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, transparent 99%, rgba(59, 130, 246, 0.1) 99%),
+                              linear-gradient(to bottom, transparent 99%, rgba(59, 130, 246, 0.1) 99%);
+            background-size: 50pt 50pt;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        .circuit-element {
+            position: absolute;
+            bottom: 30pt;
+            left: 30pt;
+            width: 60pt;
+            height: 60pt;
+            border: 2pt solid {{accentColor}};
+            border-radius: 50%;
+            opacity: 0.2;
+            box-shadow: 0 0 15pt {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="tech-grid"></div>
+    <div class="circuit-element"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="key-points-container">
+        <div class="key-point">
+            <h3>要点 1</h3>
+            <p>这里是第一点关键内容，简洁明了地概括核心信息</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 2</h3>
+            <p>这里是第二点关键内容，突出重要结论和发现</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 3</h3>
+            <p>这里是第三点关键内容，强调建议和下一步行动</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 4</h3>
+            <p>这里是第四点关键内容，总结整体成果和价值</p>
+        </div>
+    </div>
+</body>
+</html>

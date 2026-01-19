@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 40pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .quote-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(15, 23, 42, 0.8);
+            border-radius: 8pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 20pt rgba(59, 130, 246, 0.1);
+            position: relative;
+        }
+        .quote {
+            font-size: 28pt;
+            line-height: 1.6;
+            color: {{secondaryColor}};
+            text-align: center;
+            position: relative;
+            font-family: 'Arial Italic', Arial, sans-serif;
+        }
+        .quote::before {
+            content: '"';
+            font-size: 80pt;
+            color: {{accentColor}};
+            position: absolute;
+            top: -40pt;
+            left: -30pt;
+            opacity: 0.4;
+            text-shadow: 0 0 15pt {{accentColor}};
+        }
+        .quote::after {
+            content: '"';
+            font-size: 80pt;
+            color: {{accentColor}};
+            position: absolute;
+            bottom: -60pt;
+            right: -30pt;
+            opacity: 0.4;
+            text-shadow: 0 0 15pt {{accentColor}};
+        }
+        .quote-author {
+            font-size: 22pt;
+            color: {{primaryColor}};
+            margin-top: 30pt;
+            text-align: right;
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+        }
+        .tech-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, transparent 99%, rgba(59, 130, 246, 0.1) 99%),
+                              linear-gradient(to bottom, transparent 99%, rgba(59, 130, 246, 0.1) 99%);
+            background-size: 50pt 50pt;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        .circuit-element {
+            position: absolute;
+            top: 30pt;
+            right: 30pt;
+            width: 60pt;
+            height: 60pt;
+            border: 2pt solid {{accentColor}};
+            border-radius: 50%;
+            opacity: 0.2;
+            box-shadow: 0 0 15pt {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="tech-grid"></div>
+    <div class="circuit-element"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="quote-container">
+        <div class="quote-content">
+            <div class="quote">这里是引用的内容，用于强调重要的观点或名人名言。引用内容应该简洁有力，能够引起观众的共鸣。</div>
+            <div class="quote-author">— 引用作者</div>
+        </div>
+    </div>
+</body>
+</html>

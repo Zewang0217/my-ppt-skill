@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20pt;
+            height: calc(100% - 120pt);
+        }
+        .chart-container {
+            flex: 1;
+            background-color: rgba(15, 23, 42, 0.8);
+            border-radius: 8pt;
+            padding: 25pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 20pt rgba(59, 130, 246, 0.1);
+        }
+        .chart-title {
+            font-size: 22pt;
+            color: {{secondaryColor}};
+            margin-bottom: 20pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            text-align: center;
+        }
+        .chart-placeholder {
+            width: 100%;
+            height: calc(100% - 40pt);
+            background-color: rgba(15, 23, 42, 0.5);
+            border: 2pt dashed {{accentColor}};
+            border-radius: 6pt;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .tech-grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, transparent 98%, rgba(59, 130, 246, 0.2) 98%),
+                              linear-gradient(to bottom, transparent 98%, rgba(59, 130, 246, 0.2) 98%);
+            background-size: 10% 10%;
+            animation: gridPulse 3s ease-in-out infinite;
+        }
+        @keyframes gridPulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+        .line-chart-skeleton {
+            position: absolute;
+            width: 80%;
+            height: 60%;
+        }
+        .line {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 60%;
+            background: linear-gradient(135deg, {{primaryColor}}, {{secondaryColor}});
+            clip-path: polygon(0 100%, 0 65%, 20% 45%, 40% 55%, 60% 35%, 80% 50%, 100% 30%, 100% 100%);
+            opacity: 0.5;
+            filter: drop-shadow(0 0 8pt {{primaryColor}});
+        }
+        .placeholder-text {
+            font-size: 18pt;
+            color: {{accentColor}};
+            z-index: 1;
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2pt;
+            text-shadow: 0 0 10pt {{accentColor}};
+        }
+        .chart-legend {
+            display: flex;
+            justify-content: center;
+            gap: 30pt;
+            margin-top: 20pt;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8pt;
+            font-size: 14pt;
+            color: {{textColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .legend-color {
+            width: 16pt;
+            height: 16pt;
+            border-radius: 50%;
+            box-shadow: 0 0 10pt currentColor;
+        }
+        .legend-color.primary {
+            background-color: {{primaryColor}};
+            color: {{primaryColor}};
+        }
+        .legend-color.secondary {
+            background-color: {{secondaryColor}};
+            color: {{secondaryColor}};
+        }
+        .legend-color.accent {
+            background-color: {{accentColor}};
+            color: {{accentColor}};
+        }
+        .circuit-element {
+            position: absolute;
+            width: 40pt;
+            height: 40pt;
+            border: 2pt solid {{accentColor}};
+            border-radius: 50%;
+            opacity: 0.3;
+            box-shadow: 0 0 15pt {{accentColor}};
+        }
+        .circuit-element.top-left {
+            top: 10pt;
+            left: 10pt;
+        }
+        .circuit-element.bottom-right {
+            bottom: 10pt;
+            right: 10pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="circuit-element top-left"></div>
+    <div class="circuit-element bottom-right"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="content">
+        <div class="chart-container">
+            <div class="chart-title">折线图标题</div>
+            <div class="chart-placeholder">
+                <div class="tech-grid"></div>
+                <div class="line-chart-skeleton">
+                    <div class="line"></div>
+                </div>
+                <div class="placeholder-text">折线图将显示在这里</div>
+            </div>
+            <div class="chart-legend">
+                <div class="legend-item">
+                    <div class="legend-color primary"></div>
+                    <span>系列 1</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color secondary"></div>
+                    <span>系列 2</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color accent"></div>
+                    <span>系列 3</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

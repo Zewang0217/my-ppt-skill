@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .grid-container {
+            flex: 1;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 5pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .agenda-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20pt;
+            height: 100%;
+        }
+        .grid-item {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 25pt;
+            border-radius: 5pt;
+            border-left: 4pt solid {{primaryColor}};
+            box-shadow: 0 1pt 4pt rgba(0, 0, 0, 0.1);
+        }
+        .grid-item h3 {
+            font-size: 22pt;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            display: flex;
+            align-items: center;
+        }
+        .grid-item h3::before {
+            content: counter(item);
+            background-color: {{primaryColor}};
+            color: white;
+            width: 32pt;
+            height: 32pt;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18pt;
+            margin-right: 15pt;
+        }
+        .grid-item p {
+            font-size: 18pt;
+            line-height: 1.5;
+            color: {{textColor}};
+        }
+        .agenda-grid {
+            counter-reset: item;
+        }
+        .grid-item {
+            counter-increment: item;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="grid-container">
+        <div class="agenda-grid">
+            <div class="grid-item">
+                <h3>议程项</h3>
+                <p>这里是议程的第一个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项</h3>
+                <p>这里是议程的第二个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项</h3>
+                <p>这里是议程的第三个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项</h3>
+                <p>这里是议程的第四个项目，包含简短描述</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

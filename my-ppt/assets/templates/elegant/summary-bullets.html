@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+            font-family: Georgia, serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{accentColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            font-family: Georgia, serif;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+            font-style: italic;
+        }
+        .summary-container {
+            flex: 1;
+            background-color: rgba(248, 250, 252, 0.8);
+            border-radius: 8pt;
+            padding: 40pt;
+            border: 1pt solid rgba(139, 92, 246, 0.2);
+            box-shadow: 0 4pt 12pt rgba(0, 0, 0, 0.05);
+        }
+        .summary-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .summary-list li {
+            font-size: 22pt;
+            line-height: 1.8;
+            color: {{secondaryColor}};
+            margin-bottom: 20pt;
+            position: relative;
+            padding-left: 40pt;
+        }
+        .summary-list li::before {
+            content: '•';
+            color: {{accentColor}};
+            font-size: 30pt;
+            position: absolute;
+            left: 0;
+            top: -5pt;
+        }
+        .decorative-element {
+            position: absolute;
+            bottom: 30pt;
+            right: 30pt;
+            width: 80pt;
+            height: 80pt;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-element"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="summary-container">
+        <ul class="summary-list">
+            <li>总结要点 1：这里是第一点总结内容，简洁明了地概括主要信息</li>
+            <li>总结要点 2：这里是第二点总结内容，突出关键结论和发现</li>
+            <li>总结要点 3：这里是第三点总结内容，强调重要的建议和下一步行动</li>
+            <li>总结要点 4：这里是第四点总结内容，总结整体成果和价值</li>
+            <li>总结要点 5：这里是第五点总结内容，展望未来发展方向</li>
+        </ul>
+    </div>
+</body>
+</html>

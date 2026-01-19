@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Black', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1pt;
+        }
+        .grid-container {
+            flex: 1;
+            background-color: rgba(15, 23, 42, 0.8);
+            border-radius: 8pt;
+            padding: 40pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 20pt rgba(59, 130, 246, 0.1);
+            position: relative;
+        }
+        .tech-grid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, transparent 99%, rgba(59, 130, 246, 0.1) 99%),
+                              linear-gradient(to bottom, transparent 99%, rgba(59, 130, 246, 0.1) 99%);
+            background-size: 50pt 50pt;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        .agenda-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25pt;
+            height: 100%;
+        }
+        .grid-item {
+            background-color: rgba(15, 23, 42, 0.9);
+            padding: 30pt;
+            border-radius: 6pt;
+            border: 1pt solid rgba(59, 130, 246, 0.3);
+            box-shadow: 0 0 15pt rgba(59, 130, 246, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .grid-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+        .grid-item:hover {
+            border-color: rgba(59, 130, 246, 0.6);
+            box-shadow: 0 0 25pt rgba(59, 130, 246, 0.2);
+        }
+        .grid-item:hover::before {
+            left: 100%;
+        }
+        .grid-item h3 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 12pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 0.5pt;
+            display: flex;
+            align-items: center;
+        }
+        .grid-item h3::before {
+            content: '[';
+            color: {{accentColor}};
+            margin-right: 10pt;
+        }
+        .grid-item h3::after {
+            content: ']';
+            color: {{accentColor}};
+            margin-left: 10pt;
+        }
+        .grid-item p {
+            font-size: 18pt;
+            line-height: 1.5;
+            color: {{textColor}};
+        }
+        .circuit-element {
+            position: absolute;
+            bottom: 30pt;
+            right: 30pt;
+            width: 60pt;
+            height: 60pt;
+            border: 2pt solid {{accentColor}};
+            border-radius: 50%;
+            opacity: 0.2;
+            box-shadow: 0 0 15pt {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="tech-grid"></div>
+    <div class="circuit-element"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="grid-container">
+        <div class="agenda-grid">
+            <div class="grid-item">
+                <h3>议程项 1</h3>
+                <p>这里是议程的第一个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 2</h3>
+                <p>这里是议程的第二个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 3</h3>
+                <p>这里是议程的第三个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 4</h3>
+                <p>这里是议程的第四个项目，包含简短描述</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

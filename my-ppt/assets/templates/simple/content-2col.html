@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .content {
+            display: flex;
+            gap: 25pt;
+            height: calc(100% - 120pt);
+        }
+        .column {
+            flex: 1;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 5pt;
+            padding: 25pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .column h2 {
+            font-size: 22pt;
+            color: {{primaryColor}};
+            margin-bottom: 15pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            border-bottom: 2pt solid {{primaryColor}};
+            padding-bottom: 8pt;
+        }
+        .column p {
+            font-size: 18pt;
+            line-height: 1.6;
+            color: {{textColor}};
+            margin-bottom: 15pt;
+        }
+        .column ul {
+            list-style-type: square;
+            padding-left: 20pt;
+        }
+        .column li {
+            font-size: 18pt;
+            line-height: 1.6;
+            color: {{textColor}};
+            margin-bottom: 10pt;
+        }
+        .divider {
+            width: 1pt;
+            background-color: {{primaryColor}};
+            margin: 0 10pt;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="content">
+        <div class="column">
+            <h2>左侧标题</h2>
+            <p>这里是左侧列的内容。您可以添加段落文本、项目符号列表或其他内容。</p>
+            <ul>
+                <li>项目符号 1</li>
+                <li>项目符号 2</li>
+                <li>项目符号 3</li>
+                <li>项目符号 4</li>
+            </ul>
+            <p>可以根据需要添加更多内容，保持页面的平衡和美观。</p>
+        </div>
+        
+        <div class="divider"></div>
+        
+        <div class="column">
+            <h2>右侧标题</h2>
+            <p>这里是右侧列的内容。您可以添加段落文本、项目符号列表或其他内容。</p>
+            <ul>
+                <li>项目符号 1</li>
+                <li>项目符号 2</li>
+                <li>项目符号 3</li>
+                <li>项目符号 4</li>
+            </ul>
+            <p>可以根据需要添加更多内容，保持页面的平衡和美观。</p>
+        </div>
+    </div>
+</body>
+</html>

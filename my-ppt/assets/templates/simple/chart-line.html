@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            font-family: Arial, sans-serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 30pt;
+        }
+        .header {
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{primaryColor}};
+        }
+        h1 {
+            font-size: 32pt;
+            color: {{primaryColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 20pt;
+            height: calc(100% - 120pt);
+        }
+        .chart-container {
+            flex: 1;
+            background-color: rgba(59, 130, 246, 0.05);
+            border-radius: 5pt;
+            padding: 25pt;
+            border: 1pt solid rgba(59, 130, 246, 0.2);
+        }
+        .chart-title {
+            font-size: 20pt;
+            color: {{secondaryColor}};
+            margin-bottom: 20pt;
+            font-family: 'Arial Bold', Arial, sans-serif;
+            text-align: left;
+        }
+        .chart-placeholder {
+            width: 100%;
+            height: calc(100% - 40pt);
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 2pt dashed {{accentColor}};
+            border-radius: 5pt;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .line-chart-skeleton {
+            position: absolute;
+            width: 85%;
+            height: 70%;
+        }
+        .line {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            background: linear-gradient(135deg, {{primaryColor}}, {{accentColor}});
+            clip-path: polygon(0 100%, 0 70%, 20% 50%, 40% 60%, 60% 40%, 80% 55%, 100% 35%, 100% 100%);
+            opacity: 0.4;
+        }
+        .grid {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(to right, transparent 98%, rgba(59, 130, 246, 0.1) 98%),
+                              linear-gradient(to bottom, transparent 98%, rgba(59, 130, 246, 0.1) 98%);
+            background-size: 20% 20%;
+        }
+        .placeholder-text {
+            font-size: 16pt;
+            color: {{accentColor}};
+            z-index: 1;
+            font-weight: bold;
+        }
+        .chart-legend {
+            display: flex;
+            justify-content: flex-start;
+            gap: 25pt;
+            margin-top: 20pt;
+            padding-left: 10pt;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8pt;
+            font-size: 13pt;
+            color: {{textColor}};
+            font-family: 'Arial Bold', Arial, sans-serif;
+        }
+        .legend-color {
+            width: 14pt;
+            height: 14pt;
+            border-radius: 3pt;
+        }
+        .legend-color.primary {
+            background-color: {{primaryColor}};
+        }
+        .legend-color.secondary {
+            background-color: {{secondaryColor}};
+        }
+        .legend-color.accent {
+            background-color: {{accentColor}};
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="content">
+        <div class="chart-container">
+            <div class="chart-title">折线图标题</div>
+            <div class="chart-placeholder">
+                <div class="grid"></div>
+                <div class="line-chart-skeleton">
+                    <div class="line"></div>
+                </div>
+                <div class="placeholder-text">折线图将显示在这里</div>
+            </div>
+            <div class="chart-legend">
+                <div class="legend-item">
+                    <div class="legend-color primary"></div>
+                    <span>系列 1</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color secondary"></div>
+                    <span>系列 2</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color accent"></div>
+                    <span>系列 3</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

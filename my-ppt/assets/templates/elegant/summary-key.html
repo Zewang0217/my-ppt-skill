@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+            font-family: Georgia, serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{accentColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            font-family: Georgia, serif;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+            font-style: italic;
+        }
+        .key-points-container {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25pt;
+        }
+        .key-point {
+            background-color: rgba(248, 250, 252, 0.8);
+            border-radius: 8pt;
+            padding: 30pt;
+            border: 1pt solid rgba(139, 92, 246, 0.2);
+            box-shadow: 0 4pt 12pt rgba(0, 0, 0, 0.05);
+        }
+        .key-point h3 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 15pt;
+            font-weight: normal;
+            text-align: center;
+            border-bottom: 1pt solid rgba(236, 72, 153, 0.3);
+            padding-bottom: 10pt;
+        }
+        .key-point p {
+            font-size: 18pt;
+            line-height: 1.6;
+            color: {{textColor}};
+            text-align: center;
+        }
+        .decorative-element {
+            position: absolute;
+            top: 30pt;
+            left: 30pt;
+            width: 60pt;
+            height: 60pt;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .decorative-element.right {
+            left: auto;
+            right: 30pt;
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-element"></div>
+    <div class="decorative-element right"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="key-points-container">
+        <div class="key-point">
+            <h3>要点 1</h3>
+            <p>这里是第一点关键内容，简洁明了地概括核心信息</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 2</h3>
+            <p>这里是第二点关键内容，突出重要结论和发现</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 3</h3>
+            <p>这里是第三点关键内容，强调建议和下一步行动</p>
+        </div>
+        <div class="key-point">
+            <h3>要点 4</h3>
+            <p>这里是第四点关键内容，总结整体成果和价值</p>
+        </div>
+    </div>
+</body>
+</html>

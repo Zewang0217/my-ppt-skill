@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: {{backgroundColor}};
+            background-image: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+            font-family: Georgia, serif;
+            color: {{textColor}};
+            position: relative;
+            padding: 25pt;
+            display: flex;
+            flex-direction: column;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30pt;
+            padding-bottom: 15pt;
+            border-bottom: 2pt solid {{accentColor}};
+        }
+        h1 {
+            font-size: 36pt;
+            font-family: Georgia, serif;
+            color: {{primaryColor}};
+            margin-bottom: 10pt;
+            font-style: italic;
+        }
+        .grid-container {
+            flex: 1;
+            background-color: rgba(248, 250, 252, 0.8);
+            border-radius: 8pt;
+            padding: 40pt;
+            border: 1pt solid rgba(139, 92, 246, 0.2);
+            box-shadow: 0 4pt 12pt rgba(0, 0, 0, 0.05);
+        }
+        .agenda-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25pt;
+            height: 100%;
+        }
+        .grid-item {
+            background-color: rgba(248, 250, 252, 0.9);
+            padding: 30pt;
+            border-radius: 6pt;
+            border: 1pt solid rgba(139, 92, 246, 0.2);
+            box-shadow: 0 2pt 8pt rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .grid-item:hover {
+            transform: translateY(-2pt);
+        }
+        .grid-item h3 {
+            font-size: 24pt;
+            color: {{secondaryColor}};
+            margin-bottom: 12pt;
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+        }
+        .grid-item h3::before {
+            content: '•';
+            color: {{accentColor}};
+            font-size: 32pt;
+            margin-right: 12pt;
+        }
+        .grid-item p {
+            font-size: 18pt;
+            line-height: 1.5;
+            color: {{textColor}};
+        }
+        .decorative-element {
+            position: absolute;
+            top: 30pt;
+            right: 30pt;
+            width: 80pt;
+            height: 80pt;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .decorative-element.left {
+            left: 30pt;
+            right: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-element left"></div>
+    <div class="decorative-element"></div>
+    
+    <div class="header">
+        <h1>{{title}}</h1>
+    </div>
+    
+    <div class="grid-container">
+        <div class="agenda-grid">
+            <div class="grid-item">
+                <h3>议程项 1</h3>
+                <p>这里是议程的第一个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 2</h3>
+                <p>这里是议程的第二个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 3</h3>
+                <p>这里是议程的第三个项目，包含简短描述</p>
+            </div>
+            <div class="grid-item">
+                <h3>议程项 4</h3>
+                <p>这里是议程的第四个项目，包含简短描述</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
