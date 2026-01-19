@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 720pt;
+            height: 405pt;
+            background-color: #F8FAFC;
+            font-family: Georgia, serif;
+            color: #1E293B;
+            position: relative;
+            padding: 25pt;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20pt;
+        }
+        h1 {
+            font-size: 32pt;
+            font-family: Georgia, serif;
+            color: #8B5CF6;
+            font-style: italic;
+        }
+        .content {
+            max-width: 80%;
+            margin: 0 auto;
+        }
+        .agenda-list {
+            list-style-type: none;
+        }
+        .agenda-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15pt;
+            padding: 5pt 0;
+            border-bottom: 1pt solid rgba(139, 92, 246, 0.1);
+        }
+        .item-number {
+            font-size: 20pt;
+            font-weight: bold;
+            color: #F59E0B;
+            margin-right: 15pt;
+            min-width: 25pt;
+            font-style: italic;
+        }
+        .item-content {
+            flex: 1;
+        }
+        .item-title {
+            font-size: 18pt;
+            color: #8B5CF6;
+            font-family: Georgia, serif;
+        }
+        .item-description {
+            font-size: 12pt;
+            color: #EC4899;
+        }
+        .decorative-circle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300pt;
+            height: 300pt;
+            border: 1pt solid rgba(139, 92, 246, 0.1);
+            border-radius: 50%;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="decorative-circle"></div>
+    
+    <div class="header">
+        <h1>议程</h1>
+    </div>
+    
+    <div class="content">
+        <ul class="agenda-list">
+            <li class="agenda-item">
+                <div class="item-number"><p>1</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>技能介绍</p></div>
+                    <div class="item-description"><p>My-PPT Skill概述</p></div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number"><p>2</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>核心功能</p></div>
+                    <div class="item-description"><p>多种风格与模板</p></div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number"><p>3</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>设计特点</p></div>
+                    <div class="item-description"><p>优雅风格展示</p></div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number"><p>4</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>使用方法</p></div>
+                    <div class="item-description"><p>简单三步生成PPT</p></div>
+                </div>
+            </li>
+            
+            <li class="agenda-item">
+                <div class="item-number"><p>5</p></div>
+                <div class="item-content">
+                    <div class="item-title"><p>技术架构</p></div>
+                    <div class="item-description"><p>HTML模板与转换</p></div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
